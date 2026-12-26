@@ -1,0 +1,3 @@
+body{font:17px/1.6 "IBM Plex Sans",-apple-system,system-ui,sans-serif;max-width:640px;margin:0 auto;padding:32px 20px 64px;color:#14251F;background:#FAFBF6;border-top:14px solid #1D5747}
+h1{font-size:30px;line-height:1.2}h2{font-size:20px;margin-top:32px}a{color:#C8360E}small{color:#4C6158}
+@media (prefers-color-scheme:dark){body{background:#14352B;color:#FAFBF6;border-color:#FAFBF6}a{color:#FF9A7A}small{color:#C3D3CA}}
